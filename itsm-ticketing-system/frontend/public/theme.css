@@ -1,0 +1,168 @@
+.login-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  background:linear-gradient(90deg,#0f2a38,#0b1e36);
+  position: relative;
+  overflow: hidden;
+}
+
+.login-card{
+  width:380px;
+  padding:40px;
+  background:rgba(10,20,40,0.9);
+  border-radius:10px;
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
+  position: relative;
+  z-index: 10;
+}
+
+.login-header{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.login-form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.form-group{
+  display:flex;
+  flex-direction:column;
+}
+
+.form-group label{
+  font-size:14px;
+  margin-bottom:5px;
+}
+
+.form-input{
+  width:100%;
+  padding:10px;
+  border-radius:4px;
+  border:none;
+  outline:none;
+  background:#d9e0e7;
+}
+
+.login-button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:4px;
+  background:#d9e0e7;
+  cursor:pointer;
+  font-size:14px;
+}
+
+.login-button:hover{
+  background:#cfd6dc;
+}
+
+/* Login Glow Effect */
+.login-glow {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 245, 255, 0.15) 0%, transparent 70%);
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse-glow 3s infinite;
+}
+
+/* Login Logo */
+.login-logo {
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.login-logo h1 {
+  font-family: 'Orbitron', sans-serif;
+  font-size: 24px;
+  color: #00f5ff;
+  text-shadow: 0 0 10px rgba(0, 245, 255, 0.5);
+}
+
+/* Demo Credentials */
+.demo-credentials {
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.demo-credentials strong {
+  color: #00f5ff;
+}
+
+/* Login Content Layout */
+.login-content {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  z-index: 10;
+  position: relative;
+}
+
+/* Lamp Styles */
+.lamp-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lamp {
+  width: 120px;
+  height: 200px;
+  position: relative;
+}
+
+.lamp-head {
+  width: 120px;
+  height: 80px;
+  background: #b8d8b8;
+  border-radius: 60px 60px 20px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  transition: transform 0.1s ease-out;
+}
+
+.lamp .eye {
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border-radius: 50%;
+}
+
+.lamp .mouth {
+  width: 20px;
+  height: 10px;
+  background: #ff6b6b;
+  border-radius: 0 0 20px 20px;
+  position: absolute;
+  bottom: 15px;
+}
+
+.cord {
+  width: 4px;
+  height: 120px;
+  background: #ddd;
+  margin: auto;
+}
